@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 <!-- badges: start -->
 [![DOI](https://zenodo.org/badge/932901632.svg)](https://doi.org/10.5281/zenodo.16884460)
 <!-- badges: end -->
